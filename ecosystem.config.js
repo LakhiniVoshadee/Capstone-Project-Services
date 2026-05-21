@@ -7,6 +7,7 @@ module.exports = {
       error_file: "./logs/enrollment-error.log",
       out_file: "./logs/enrollment-out.log",
       time: true,
+      instances: 2,
     },
     {
       name: "program-service",
@@ -15,6 +16,7 @@ module.exports = {
       error_file: "./logs/program-error.log",
       out_file: "./logs/program-out.log",
       time: true,
+      instances: 2,
     },
     {
       name: "student-service",
@@ -23,6 +25,7 @@ module.exports = {
       error_file: "./logs/student-error.log",
       out_file: "./logs/student-out.log",
       time: true,
+      instances: 2,
     },
   ],
 };
